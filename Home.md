@@ -22,7 +22,7 @@
 * 클래스 : SlackApiServiceImpl
 * 구현 내용 : 특정 채널에 파일 업로드
 
-## 설정파일
+## Slack token 및 업로드 체널 설정
 * 위치 : src/main/resources
 * 파일 : application.yml
-* slack.api.token 및 channels 설정
+
