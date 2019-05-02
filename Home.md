@@ -17,6 +17,10 @@
         </dependency>
 ```
 
+## 첨부파일
+* 위치: attachment
+* 파일: english.txt, 한글테스트.txt
+
 ## 구현된 서비스
 * 서비스 위치 : src/main/java/spring.slack.api.demo.service
 * 클래스 : SlackApiServiceImpl
