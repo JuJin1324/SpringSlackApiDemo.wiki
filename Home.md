@@ -8,3 +8,11 @@
 
 ## Getting Slack Token Site
 * https://api.slack.com/custom-integrations/legacy-tokens
+
+## 사용 Dependency
+```
+         <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-webflux</artifactId>
+        </dependency>
+```
