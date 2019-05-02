@@ -16,3 +16,13 @@
             <artifactId>spring-boot-starter-webflux</artifactId>
         </dependency>
 ```
+
+## 구현된 서비스
+* 서비스 위치 : src/main/java/spring.slack.api.demo.service
+* 클래스 : SlackApiServiceImpl
+* 구현 내용 : 특정 채널에 파일 업로드
+
+## 설정파일
+* 위치 : src/main/resources
+* 파일 : application.yml
+* slack.api.token 및 channels 설정
