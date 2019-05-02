@@ -9,7 +9,7 @@
 ## Getting Slack Token Site
 * https://api.slack.com/custom-integrations/legacy-tokens
 
-## Dependency
+## Maven
 ```
          <dependency>
             <groupId>org.springframework.boot</groupId>
